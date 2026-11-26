@@ -21,7 +21,8 @@ pompom: {
         cooldown: { value: "8.8/9.2/9.6", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: {text: "Poison DMG", value: "n×4", priority: "yellow"}
+        beascuitOption: {text: "Poison DMG", value: "n×4", priority: "yellow"},
+        tartEffect: { text: "", value: "", priority: "" }
     },
     shadowMilk: {
         atk: { value: "39+", priority: "yellow" },
@@ -34,7 +35,8 @@ pompom: {
         cooldown: { value: "31.9-32.3", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: {text: "Cooldown", value: "n×4", priority: "yellow"}
+        beascuitOption: {text: "Cooldown", value: "n×4", priority: "yellow"},
+        tartEffect: { text: "", value: "", priority: "" }
     },
     prune: {
         atk: { value: "30+", priority: "yellow" },
@@ -48,7 +50,8 @@ pompom: {
         cooldown: { value: "35.1", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: {text: "Poison DMG+Cooldown", value: "(n×2 + n×2)", priority: "yellow"}
+        beascuitOption: {text: "Poison DMG+Cooldown", value: "(n×2 + n×2)", priority: "yellow"},
+        tartEffect: { text: "", value: "", priority: "" }
     },
     candyApple: {
         atk: { value: "", priority: "" },
@@ -62,7 +65,8 @@ pompom: {
         cooldown: { value: "", priority: "" },
         critResist: { value: "", priority: "" },
         debuffResist: { value: "", priority: "" },
-        beascuitOption: {text: "Atk SPD", value: "n×4", priority: "yellow"}
+        beascuitOption: {text: "Atk SPD", value: "n×4", priority: "yellow"},
+        tartEffect: { text: "", value: "", priority: "" }
     },
     blackSaphire: {
         atk: { value: "39+", priority: "yellow" },
@@ -76,7 +80,8 @@ pompom: {
         cooldown: { value: "7.7/8.2-8.7", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: {text: "Poison DMG", value: "n×4", priority: "yellow"}
+        beascuitOption: {text: "Poison DMG", value: "n×4", priority: "yellow"},
+        tartEffect: { text: "", value: "", priority: "" }
     },
     bluebarryPie: {
         atk: { value: "52+", priority: "yellow" },
@@ -89,7 +94,8 @@ pompom: {
         cooldown: { value: "0", priority: "red" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Electricity DMG", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Electricity DMG", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     creamPuff: {
         atk: { value: "30+", priority: "yellow" },
@@ -102,7 +108,8 @@ pompom: {
         cooldown: { value: "14.1-3/14.4-6", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "HP+Cooldown|HP", value: "(n×3 + n×1)|(n×4)", priority: "yellow" }
+        beascuitOption: { text: "HP+Cooldown|HP", value: "(n×3 + n×1)|(n×4)", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     creamFerret: {
         atk: { value: "30+", priority: "yellow" },
@@ -115,7 +122,8 @@ pompom: {
         cooldown: { value: "57.8+", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased Team DMG at Start of Battle (Non-Stackable)", value: "1++", priority: "yellow" }
     },
     marshmallowBunny: {
         atk: { value: "30+/52+", priority: "yellow" },
@@ -128,7 +136,8 @@ pompom: {
         cooldown: { value: "50.4-6/23.4", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "", value: "", priority: "" }
     },
     windArcher: {
         atk: { value: "77+", priority: "yellow" },
@@ -141,46 +150,50 @@ pompom: {
         cooldown: { value: "0", priority: "red" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Wind DMG", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Wind DMG", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
-    starCoral: {
-        atk: { value: "65+", priority: "yellow" },
-        hp: { value: "35", priority: "red" },
-        crit: { value: "0", priority: "red" },
-        dmgResist: { value: "0", priority: "red" },
-        amplifyBuff: { value: "0", priority: "red" },
-        def: { value: "0", priority: "red" },
-        atkSpd: { value: "2/0", priority: "green" },
-        cooldown: { value: "47.3(4)/47.8(9)", priority: "green" },
-        critResist: { value: "0", priority: "red" },
-        debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" }
-    },
-    cremeBrulee: {
-        atk: { value: "74+/65+", priority: "yellow" },
+    rambutan: {
+        atk: { value: "30+", priority: "yellow" },
         hp: { value: "35", priority: "red" },
         crit: { value: "0++", priority: "yellow" },
         dmgResist: { value: "0", priority: "red" },
         amplifyBuff: { value: "0", priority: "red" },
         def: { value: "0", priority: "red" },
-        atkSpd: { value: "74.2/74.7", priority: "green" },
-        cooldown: { value: "7.7-8.1", priority: "green" },
+        atkSpd: { value: "2.4+", priority: "green" },
+        cooldown: { value: "47/57.7/59.1(2)", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Atk SPD", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "", value: "1+", priority: "yellow" }
+    },
+    cremeBrulee: {
+        atk: { value: "74+/65+", priority: "yellow" },
+        hp: { value: "35", priority: "red" },
+        crit: { value: "0++/9+", priority: "yellow" },
+        dmgResist: { value: "0", priority: "red" },
+        amplifyBuff: { value: "0", priority: "red" },
+        def: { value: "0", priority: "red" },
+        atkSpd: { value: "71.6(7)", priority: "green" },
+        cooldown: { value: "9.0(1)", priority: "green" },
+        critResist: { value: "0", priority: "red" },
+        debuffResist: { value: "0", priority: "red" },
+        beascuitOption: { text: "Atk SPD", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     puddingALaMode: {
         atk: { value: "30", priority: "red" },
         hp: { value: "35", priority: "red" },
-        crit: { value: "21.6", priority: "green" },
+        crit: { value: "21.5(6)", priority: "green" },
         dmgResist: { value: "0", priority: "red" },
         amplifyBuff: { value: "0++/6+", priority: "yellow" },
         def: { value: "0", priority: "red" },
-        atkSpd: { value: "79.5+", priority: "yellow" },
-        cooldown: { value: "1.2-3.5", priority: "green" },
+        atkSpd: { value: "76.4(5)+", priority: "yellow" },
+        cooldown: { value: "1.1(2)", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Atk SPD", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Atk SPD", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     mintChoco: {
         atk: { value: "30", priority: "red" },
@@ -193,7 +206,8 @@ pompom: {
         cooldown: { value: "57-59+", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     avatarCreamFerret: {
         atk: { value: "65+", priority: "yellow" },
@@ -206,7 +220,8 @@ pompom: {
         cooldown: { value: "35.4-43.7", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased Team DMG at Start of Battle (Non-Stackable)", value: "1++", priority: "yellow" }
     },
     machineCreamFerret: {
         atk: { value: "88+", priority: "yellow" },
@@ -216,10 +231,11 @@ pompom: {
         amplifyBuff: { value: "0", priority: "red" },
         def: { value: "0", priority: "red" },
         atkSpd: { value: "0", priority: "red" },
-        cooldown: { value: "35.2", priority: "green" },
+        cooldown: { value: "35.2/53.8/17.8-18", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased Team DMG at Start of Battle (Non-Stackable)", value: "1++", priority: "yellow" }
     },
     frilledJellyfish: {
         atk: { value: "35+", priority: "yellow" },
@@ -232,7 +248,8 @@ pompom: {
         cooldown: { value: "34.9", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     menthol: {
         atk: { value: "74+", priority: "yellow" },
@@ -245,7 +262,8 @@ pompom: {
         cooldown: { value: "18.4/18.8/19.2/19.6", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     seltzer: {
         atk: { value: "65+", priority: "yellow" },
@@ -258,7 +276,8 @@ pompom: {
         cooldown: { value: "24.1", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     },
     seaFairy: {
         atk: { value: "35+", priority: "yellow" },
@@ -271,7 +290,8 @@ pompom: {
         cooldown: { value: "34.9", priority: "green" },
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
-        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" }
+        beascuitOption: { text: "Water DMG", value: "n×4", priority: "yellow" },
+        tartEffect: { text: "Increased DMG to All Enemies", value: "1+", priority: "yellow" }
     }
 };
 
@@ -293,7 +313,8 @@ const RIGHT_GEAR_STATS = [
 ];
 
 const BEASCUIT_STAT = { key: "beascuitOption", label: "Option" };
-const ALL_STATS = [...LEFT_GEAR_STATS, ...RIGHT_GEAR_STATS, BEASCUIT_STAT];
+const TART_EFFECT_STAT = { key: "tartEffect", label: "Effect" };
+const ALL_STATS = [...LEFT_GEAR_STATS, ...RIGHT_GEAR_STATS, BEASCUIT_STAT, TART_EFFECT_STAT];
 
 const TEAM_BUILDS = {
     redVelvetDragon: {
@@ -513,7 +534,7 @@ const TEAM_BUILDS = {
 1) На авто нажимаем на Феррета и Банни -> Они используют навык
 2) Зажимем Арчера и на ступеньке ставим скорость на 0.5
 ПОСЛЕ НАДПИСИ "BOSS"
-1) Нажимем ББП на 58.563-188 
+1) Ббп руками жмём на ~58.188-125 (33.0 спд), ~58.125-063 (33.4 спд), ~58.063-000 (33.7 спд)
 2) нажимем Пафф на 58.000-57.938
 3) На авто прожимаете всех, как только откатились
 3.1) Если у вас билд не 5 кд на Банни, то ее ручками прожимаете на 43.625
@@ -647,42 +668,50 @@ const TEAM_BUILDS = {
 -Вы должны забалнсить статы так, чтобы мантия падала на А Ла Мод и Брюле
 -Конфета Минта должна быть хотя бы +1
 -Прожим устроен так, чтобы Брюле и Минт нажали свои скиллы в середине боя до того, как на них будет наложен Silence
--В зависимости от КД Минта разный момент прожатия. Спросите/определите сами нужный момент, чтобы все работало как надо
--Если не выполняется 13 пункт Таймингов, нужно немного поднять кд/аткспд
+Тайминги указаны с учётом 59.1(2)% Рамбу, 35.8-36% Ферретом и 59.8(9)% Минтом. При разных кд разные тайминги, и, к сожалению, тут всё становится слишком индивидуально 
+-Тайминги ниже относятся к прежней сборке. Тайминги Rambutan пока не указаны.
 Тайминги:
 ДО НАДПИСИ "BOSS"
-1) Нажимаем Феррета и Коралл сразу как появилась возможность
-2) Нажимаем Минта в зависимости от его кд
-3) Зажимаем А Ла Мод -> она начинает анимацию скилла
-4) Зажимаем Брюле
+1) Зажать Феррета на авто
+2) Прожимаете Минта в зависимости от его кд (для 59.8 очень рядом со ступенькой)
+3) Зажать Мод
 ПОСЛЕ НАДПИСИ "BOSS"
-1) Автокаст скиллов Коралл и Феррета
-2) Минт прожимается самостоятельно после Феррета
-3) Ставим часы на Феррета
-4) Спам скиллов
-5) А Ла Мод !САМИ! прожимаете ~33.0 секунде
-6) Ставите скорость на 0.5
-7) Нажимаем Коралл
-8) Нажимаем Брюле и Минта (именно тут они не должны попасть под сайленс)
-9) Спам скиллами
-10) А Ла Мод !САМИ! прожимаете на 17.313-125
-11) Спам Скиллами
-12) А Ла Мод !САМИ! прожимаете после последней ульты Брюле
-13) Последний скилл Коралл должен быть около 1.563
+1) Мод прожимается автоматически
+2) Зажимаете Брюле
+3) После скилла Брюле прожимаете Рамбутан
+4) Прожимаем Феррета на 51.500
+5) Минт прожимается САМ на 50.500
+6) Рамбутан прожимается САМА на 49.500
+7) Зажать Брюле на авто
+8) Прожимаем Минта на 42.750
+8) Если у вас вышло что Минт прожался на 42.688, то советую нажимать Рамбу по кд
+8.1) Мод без авто на ~33.000
+8.2) Минта и Брюле прожимаете вместе, отключив авто
+9) (Основной сценарий) Прожимаем Рамбу на 42.375
+10) Зажимаем Феррета на авто
+11) Зажимаем Минта на авто
+12) Рамбутан прожимается САМА на 34.125
+13) Мод прожимается САМА на 33.125
+14) Зажимаете Минта на авто, прожимаете Рамбу и Брюле. Тут важно чтобы Минт, Брюле и по возможности Рамбутан не попались под сайленс и смогли сдать навыки
+15) После сайленса Феррет зажимаем на авто, Минта зажимаем на авто, Рамбутан зажимаем на авто
+16) Мод прожимаемся САМА на 17.375
+17) Рамбу зажимаем на авто, Феррет зажимаем на авто, Брюле зажимаем на авто
+18) Минта нажимаем сами по откату
+19) Сразу после скилла Минта ставим его на авто, Мод и Рамбутан не трогаем до последнего скилла Минта
 `,
         rows: [
             {
-                statsId: "starCoral",
-                name: "Star Coral Cookie",
-                image: "../images/Cookie_star_coral_card.png",
+                statsId: "rambutan",
+                name: "Rambutan Cookie",
+                image: "../images/Crk_rambutan_default.png",
                 tart: "../images/Topping_tart_chocolate_3.png",
                 descriptionTitle: "Сборка",
                 tops: [
                     "../images/CD_top.png",
                     "../images/CD_top.png",
-                    "../images/ATK_top.png",
-                    "../images/ATK_top.png",
-                    "../images/ATK_top.png"
+                    "../images/CD_top.png",
+                    "../images/CD_top.png",
+                    "../images/CD_top.png"
                 ]
             },
             {
@@ -708,6 +737,16 @@ const TEAM_BUILDS = {
                             "../images/ATK_top.png",
                             "../images/ATK_top.png",
                             "../images/Spd_top.png",
+                            "../images/Spd_top.png"
+                        ]
+                    },
+                    {
+                        tart: "../images/Topping_tart_caramel_3.png",
+                        tops: [
+                            "../images/ATK_top.png",
+                            "../images/ATK_top.png",
+                            "../images/ATK_top.png",
+                            "../images/Crit_top.png",
                             "../images/Spd_top.png"
                         ]
                     }
@@ -1016,13 +1055,14 @@ function renderGearStatRow(stat, statData, statsId, extraClass = "gear-stat-row"
         ? "-"
         : escapeHtml(statData.value);
 
-    const isBeascuitOption = stat.key === "beascuitOption";
+    const isTartEffect = stat.key === "tartEffect";
+    const isTextOption = isTartEffect || stat.key === "beascuitOption";
 
-    const statName = isBeascuitOption && String(statData.text).trim() !== ""
+    const statName = isTextOption && String(statData.text).trim() !== ""
         ? escapeHtml(statData.text)
         : stat.label;
 
-    const nameClass = isBeascuitOption
+    const nameClass = isTextOption
         ? "gear-stat-name beascuit-option-name"
         : "gear-stat-name";
 
@@ -1035,7 +1075,7 @@ function renderGearStatRow(stat, statData, statsId, extraClass = "gear-stat-row"
             <div class="gear-stat-value-editor" data-priority="${priority}">
                 <span class="gear-stat-number">
                     <span>${value}</span>
-                    <span class="gear-stat-percent">%</span>
+                    ${isTartEffect ? "" : '<span class="gear-stat-percent">%</span>'}
                 </span>
             </div>
         </div>
@@ -1074,6 +1114,16 @@ function renderCharacterStatsPanel(row) {
                     )}
                 </div>
 
+                <div class="gear-stats-title beascuit-stats-title">Tart Effect</div>
+
+                <div class="beascuit-options-grid">
+                    ${renderGearStatRow(
+                        TART_EFFECT_STAT,
+                        characterStats[TART_EFFECT_STAT.key],
+                        row.statsId,
+                        "beascuit-option-row"
+                    )}
+                </div>
             </div>
     `;
 }
