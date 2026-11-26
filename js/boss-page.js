@@ -609,7 +609,7 @@ const TEAM_BUILDS = {
                             "../images/Crit_top.png",
                             "../images/Hp_top.png",
                             "../images/Hp_top.png",
-                            "../images/HP_top.png"
+                            "../images/Hp_top.png"
                         ]
                     }
                 ]
