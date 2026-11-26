@@ -165,7 +165,7 @@ pompom: {
         critResist: { value: "0", priority: "red" },
         debuffResist: { value: "0", priority: "red" },
         beascuitOption: { text: "Cooldown", value: "n×4", priority: "yellow" },
-        tartEffect: { text: "", value: "1+", priority: "yellow" }
+        tartEffect: { text: "Fireworks Every 10 Sec & Increased ATK", value: "1+", priority: "yellow" }
     },
     cremeBrulee: {
         atk: { value: "74+/65+", priority: "yellow" },
